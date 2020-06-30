@@ -1,0 +1,1 @@
+Si Linux fait mieux en étant gratuit, pourquoi Windows est-il payant ?
