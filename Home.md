@@ -13,3 +13,5 @@ Vous devez ensuite sélectionner l'édition de Windows qui est installé sur vot
 
 Le programme vous demandera de confirmer votre choix, car si vous choisissez la mauvaise édition de Windows, le programme sera inefficace.
 
+![Confirmation du choix de l'édition de Windows 10](https://i.ibb.co/mHKfxKH/Confirm-Choix-Win10-Edition.png)
+
