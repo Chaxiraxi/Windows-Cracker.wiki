@@ -13,5 +13,6 @@ Vous devez ensuite sélectionner l'édition de Windows qui est installé sur vot
 
 Le programme vous demandera de confirmer votre choix, car si vous choisissez la mauvaise édition de Windows, le programme sera inefficace.
 
-![Confirmation du choix de l'édition de Windows 10](https://i.ibb.co/mHKfxKH/Confirm-Choix-Win10-Edition.png)
+Vous verrez ensuite un message vous indiquant que le crack est en cours, puis qui vous indiquera que l'activation est terminée. Vous n'aurez plus qu'à appuyer sur n'importe quel touche pour fermer le programme. (Fermer la fenêtre normalement convient aussi)
 
+![Crack en cours](https://i.ibb.co/L0LHvHz/image.png)
