@@ -9,7 +9,7 @@ Le programme a besoin des droits administrateurs pour fonctionner. Si vous n'ave
 ### Le menu de sélection
 Vous devez ensuite sélectionner l'édition de Windows qui est installé sur votre ordinateur en tapant le numéro correspondant, puis taper sur ENTER.
 
-![Choix de l'édition de Windows 10](https://i.ibb.co/6HyqBNV/Choix-Win10-edition.png)
+![Choix de l'édition de Windows 10](https://i.ibb.co/2vw1b8t/Choix-Win10-Edition.png)
 
 Le programme vous demandera de confirmer votre choix, car si vous choisissez la mauvaise édition de Windows, le programme sera inefficace.
 
