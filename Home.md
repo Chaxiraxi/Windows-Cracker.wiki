@@ -1,6 +1,6 @@
 # Bienvenue sur le Wiki du Chaxi-Windows Cracker !
 ## Introduction
-L'utilisation du programme est très simple en soi. Il s'agit d'un script qui va automatiser l'activation gratuite de n'importe quelle édition de Windows 10 gratuitement. Vous n'avez juste qu'à choisir votre édition de Windows dans un menu, et le programme le crack pour vous !
+L'utilisation du programme est très simple en soi. Il s'agit d'un script qui va automatiser l'activation de n'importe quelle édition de Windows 10 gratuitement. Vous n'avez juste qu'à choisir votre édition de Windows dans un menu, et le programme le crack pour vous !
 ## Marche à suivre
 ### Les droits admin
 Le programme a besoin des droits administrateurs pour fonctionner. Si vous n'avez pas lancé le script en tant qu'admin, vous aurez une demande automatique que vous devez accepter pour continuer.
